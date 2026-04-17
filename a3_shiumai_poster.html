@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>横浜とともに歩んだ シウマイ弁当</title>
+  <style>
+    @page {
+      size: A3 landscape;
+      margin: 14mm;
+    }
+
+    :root {
+      --ki-red: #b40019;
+      --ki-red-dark: #8f0014;
+      --bg: #fff7f7;
+      --text: #2a2a2a;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .sheet {
+      width: 100%;
+      min-height: calc(100vh - 2mm);
+      background: linear-gradient(180deg, #fff 0%, #fff8f8 100%);
+      border: 3px solid var(--ki-red);
+      border-radius: 14px;
+      padding: 22mm 18mm 18mm;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 14mm;
+    }
+
+    .title {
+      text-align: center;
+      color: var(--ki-red-dark);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1.35;
+      font-size: 62px;
+      margin: 0;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10mm;
+      align-items: stretch;
+    }
+
+    .card {
+      background: var(--white);
+      border: 3px solid var(--ki-red);
+      border-radius: 12px;
+      padding: 7mm 6mm 6mm;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 5mm;
+      box-shadow: 0 2mm 6mm rgba(180, 0, 25, 0.12);
+    }
+
+    .year {
+      margin: 0;
+      color: var(--ki-red);
+      font-size: 42px;
+      font-weight: 800;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .image-placeholder {
+      width: 100%;
+      height: 85mm;
+      border: 2.5px dashed var(--ki-red);
+      border-radius: 8px;
+      background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 10px,
+        #ffe6ea 10px,
+        #ffe6ea 20px
+      );
+      display: grid;
+      place-items: center;
+      color: #b24a5a;
+      font-weight: 700;
+      font-size: 28px;
+      text-align: center;
+      padding: 4mm;
+    }
+
+    .desc {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.5;
+      font-weight: 700;
+      text-align: left;
+      word-break: auto-phrase;
+    }
+
+    .footer {
+      background: var(--ki-red);
+      color: #fff;
+      border-radius: 10px;
+      padding: 7mm 9mm;
+      text-align: center;
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.35;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .sheet {
+        min-height: auto;
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <h1 class="title">横浜とともに歩んだ シウマイ弁当</h1>
+
+    <section class="timeline" aria-label="崎陽軒の歴史">
+      <article class="card">
+        <h2 class="year">1908</h2>
+        <div class="image-placeholder">画像差し替え<br />（創業当時）</div>
+        <p class="desc">横浜駅で創業。港町のにぎわいとともに、駅弁文化を支える歩みが始まりました。</p>
+      </article>
+
+      <article class="card">
+        <h2 class="year">1928</h2>
+        <div class="image-placeholder">画像差し替え<br />（シウマイ誕生）</div>
+        <p class="desc">冷めてもおいしい工夫を重ね、横浜名物となるシウマイが誕生しました。</p>
+      </article>
+
+      <article class="card">
+        <h2 class="year">1946</h2>
+        <div class="image-placeholder">画像差し替え<br />（戦後再開）</div>
+        <p class="desc">戦後の混乱を越えて営業を再開。人々の日常に、温かな食の喜びを届けました。</p>
+      </article>
+
+      <article class="card">
+        <h2 class="year">1950</h2>
+        <div class="image-placeholder">画像差し替え<br />（シウマイ娘）</div>
+        <p class="desc">シウマイ娘が駅頭に立ち、崎陽軒の味と笑顔を多くの人へ広めました。</p>
+      </article>
+
+      <article class="card">
+        <h2 class="year">1954</h2>
+        <div class="image-placeholder">画像差し替え<br />（シウマイ弁当）</div>
+        <p class="desc">シウマイ弁当が登場。時代を超えて愛される、横浜の定番弁当となりました。</p>
+      </article>
+    </section>
+
+    <p class="footer">今日のお弁当はこの歴史の続きです</p>
+  </main>
+</body>
+</html>
